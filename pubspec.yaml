@@ -75,7 +75,7 @@ dependencies:
 
   # ===== Notificaciones y Recordatorios =====
   # Notificaciones locales programadas
-  flutter_local_notifications: ^16.3.2
+  #flutter_local_notifications: ^16.3.2
   # Programación de tareas en segundo plano
   workmanager: ^0.5.2
   # Zona horaria para notificaciones
